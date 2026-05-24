@@ -1,0 +1,20 @@
+# Caches
+__pycache__/
+*.pyc
+
+# Environment and sensitive data
+.env
+.venv/
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+
+# Local/scratch files
+scratch/
+check_file.py
+check_dashes.py
+find_dashes.py
+list_all_files.py

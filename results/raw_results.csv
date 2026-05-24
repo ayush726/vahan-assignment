@@ -1,0 +1,41 @@
+model,filename,locality,sentence,condition,language,latency_ms,error,wer,cer,locality_exact_match,locality_fuzzy_score,transcript
+Whisper-large-v3,koramangala_quiet_01.mp3,koramangala,kal friend me sath na koramangala ghoom aya tha,quiet,hindi,35001.4,,1.0,0.8298,False,0.0,कल प्रेंड के साथ ना कोलमंगला घूम गए था
+Whisper-large-v3,indranagar_traffic_02.mp3,indiranagar,mein office se usally indranagar chala jata hoon,traffic,hinglish,24249.3,,1.0,0.8542,False,0.0,मैं ऑफिस्ट से यूजरली इंजरनेगर चला जाता हूँ
+Whisper-large-v3,marathahalli_quiet_03.mp3,marathahalli,it's showing that the cab driver is in  marathahalli only,quiet,english,111553.8,,1.2,0.8571,False,0.0,इस चुएंग दाएड द टाइप राइवर डिजिजिन मारन थल्ली ओनली कर दो
+Whisper-large-v3,whitefield_quiet_04.mp3,whitefield,hai white field se aane me bohot late ho gaya,quiet,hinglish,18602.1,,0.7,0.4889,False,90.0,आज white field से आने में बहुत late हो गया
+Whisper-large-v3,electroniccity_quiet_05.mp3,electronic city,aaj mera interview electronic city mein tha,quiet,hindi,22037.8,,1.1429,0.8605,False,11.1,आज मेरा इंटरव्यू इलेक्ट्रोनिक ही तीम है था
+Whisper-large-v3,hsrlayout_quiet_06.mp3,hsr layout,abhi ek flat dekh raha hun hsrlayout mein,quiet,hindi,19526.1,,1.0,0.5366,True,100.0,"अभी एक flat देख रहा हूँ, HSR layout में"
+Whisper-large-v3,yelahanka_quiet_07.mp3,yelahanka,actually mera cousin rehta hai yelahanka mein,quiet,hinglish,21910.8,,1.1429,0.8667,False,0.0,अच्छीली मेरा कौजन रहता है येला हंका में
+Whisper-large-v3,jayanagar_wind_08.mp3,jayanagar,weekend mein main jayanagar jane wala hun,wind,hindi,19017.1,,1.1429,0.8537,False,0.0,वीकेंड में मैं जय नगर जाने वाला हूँ
+Whisper-large-v3,rajajinagar_quiet_low_09.mp3,rajajinagar,ek aacha restaurant mila rajajinagar side,quiet_low,hindi,20562.2,,1.1667,0.878,False,0.0,एक अच्छा रेस्टोरेंट मिला राजाजी नगर साइड
+Whisper-large-v3,hebbal_wind_10.mp3,hebbal,apko iss bus stand se hebbal jane wali bus mill jayegi thode der me aati hi hogi,wind,hindi,24740.5,,1.0,0.825,False,0.0,आपको इस बस्टंड से हबाल जाने वर बस मिल जाएगी थोड़े दिर में आती होगी
+Whisper-large-v3,silkboard_wind_11.mp3,silk board,mere flat se silk board bohot pass hai,wind,hindi,20809.0,,1.0,0.8158,False,15.4,मेरे प्लाज से सिल्कोट बस्कांग बहुत मुद्दी है
+Whisper-large-v3,btm_noise_12.mp3,btm layout,btm metro station ke agal bagal bohot sara PG hai,noisy,hindi,23612.5,,1.0,0.8367,False,15.4,बीटियम मेट्रो स्टेशन के अगल वर्ग बहुत सारा पीजी है
+Whisper-large-v3,majestic_noise_13.mp3,majestic,yahan se majestic jane mein tumhe lagbhag 30 minutes lag jayega,noisy,hinglish,23730.6,,1.0909,0.8095,False,0.0,कि यहां से मजेस्टिक जाने में तुम्हें लगभर 30 मिनट लग जाएगी अ
+Whisper-large-v3,bellandur_train_noise_14.mp3,bellandur,mera office pehle bellandur mein tha,train,hindi,19606.3,,1.1667,0.8611,False,0.0,मेरा आफिस पहले बलेंडोर में भी था
+Whisper-large-v3,mg_road_noise_15.mp3,mg road,kal mg road me earings stall lagne wale hai,noisy,hinglish,19841.3,,0.7778,0.5349,True,100.0,कल MG Road में Earrings स्टॉल लगने वाले हैं
+Whisper-large-v3,jpnagar_rain_noise_16.mp3,jp nagar,yaar jp nagar me bohot tej barish ho rahi hai,rain,hindi,21765.4,,1.1,0.8,False,18.2,यार जेपी नगर में तो बहुत देश बारिश हो रही है
+Whisper-large-v3,arekere_noise_17.mp3,arekere,Mera dost ka flat arekere mein hai,noisy,hindi,26887.7,,2.8571,1.1765,False,0.0,कि मेरी दोस्त का फ्लाट अरे के रह में है कि अ अ अ अ अ अ अ अ अ
+Whisper-large-v3,yashwantpur_noise_18.mp3,yeshwanthpur,train yashwantpur aadhe ghante late pahuchegi,noisy,hinglish,22531.3,,1.0,0.8889,False,0.0,प्रेन यश्वनपूर आदे जंटे लेट पहुंचेगी
+Whisper-large-v3,bommanahalli_noise_19.mp3,bommanahalli,Bro i will meet you at bommanahalli bus stop in few minutes kindly wait,noisy,english,28131.9,,1.0,0.8451,False,0.0,"ब्रो, मैं आपको बमनाली बस्टॉप में पुरा दिया हूँ, आपको प्रभावित देखें।"
+Whisper-large-v3,krpuram_quiet_20.mp3,kr puram,kr puram bridge cross karne mein hi aadha time chala jata hai,quiet,hinglish,26604.3,,1.0,0.8197,False,18.2,यह पूरम ब्रिज क्रॉस करने में ही आधा टाइम चला जाता है
+Deepgram-nova-2,koramangala_quiet_01.mp3,koramangala,kal friend me sath na koramangala ghoom aya tha,quiet,hindi,2443.6,,1.0,0.6809,False,21.1,कल friend के साथ ना call मंगला घूम आया था.
+Deepgram-nova-2,indranagar_traffic_02.mp3,indiranagar,mein office se usally indranagar chala jata hoon,traffic,hinglish,840.9,,1.0,0.625,False,18.2,मैं office से usually दुर्गा नगर चला जाता हूं.
+Deepgram-nova-2,marathahalli_quiet_03.mp3,marathahalli,it's showing that the cab driver is in  marathahalli only,quiet,english,656.3,,0.3,0.2857,False,41.7,It's showing that the cab private is in models थल्ली only.
+Deepgram-nova-2,whitefield_quiet_04.mp3,whitefield,hai white field se aane me bohot late ho gaya,quiet,hinglish,1004.5,,0.9,0.5111,True,100.0,आज Whitefield से आने में बहुत late हो गया.
+Deepgram-nova-2,electroniccity_quiet_05.mp3,electronic city,aaj mera interview electronic city mein tha,quiet,hindi,1262.5,,0.5714,0.3256,True,100.0,आज मेरा interview electronic city में था.
+Deepgram-nova-2,hsrlayout_quiet_06.mp3,hsr layout,abhi ek flat dekh raha hun hsrlayout mein,quiet,hindi,687.6,,1.0,0.5366,True,100.0,अभी एक flat देख रहा हूं HSR layout में.
+Deepgram-nova-2,yelahanka_quiet_07.mp3,yelahanka,actually mera cousin rehta hai yelahanka mein,quiet,hinglish,673.9,,0.8571,0.5556,False,28.6,"Actually मेरा cousin रहता है, यह लहंगका में."
+Deepgram-nova-2,jayanagar_wind_08.mp3,jayanagar,weekend mein main jayanagar jane wala hun,wind,hindi,731.4,,0.8571,0.6829,False,13.3,Weekend में मैं जयनगर जाने वाला हूं.
+Deepgram-nova-2,rajajinagar_quiet_low_09.mp3,rajajinagar,ek aacha restaurant mila rajajinagar side,quiet_low,hindi,652.3,,0.8333,0.5366,False,36.4,एक अच्छा restaurant मिला राजाजी नगर side.
+Deepgram-nova-2,hebbal_wind_10.mp3,hebbal,apko iss bus stand se hebbal jane wali bus mill jayegi thode der me aati hi hogi,wind,hindi,1272.5,,0.9412,0.7375,False,16.7,आपको इस बस stand से हैवाल जाने वाली बस मिल जाएगी. थोड़ी देर में आती ही होगी.
+Deepgram-nova-2,silkboard_wind_11.mp3,silk board,mere flat se silk board bohot pass hai,wind,hindi,660.0,,1.125,0.7895,False,22.2,मेरे plan से शिरकत बहुत time बहुत लंबे है.
+Deepgram-nova-2,btm_noise_12.mp3,btm layout,btm metro station ke agal bagal bohot sara PG hai,noisy,hindi,1016.3,,0.6,0.4694,False,58.8,BTM metro station के अगल बगल बहुत सारा PG है.
+Deepgram-nova-2,majestic_noise_13.mp3,majestic,yahan se majestic jane mein tumhe lagbhag 30 minutes lag jayega,noisy,hinglish,660.3,,1.0909,0.6825,False,37.5,ध्यान से मैं just रुक जाने में तुम्हें लगभग फटे minutes लग जाएगी.
+Deepgram-nova-2,bellandur_train_noise_14.mp3,bellandur,mera office pehle bellandur mein tha,train,hindi,794.1,,1.1667,0.6667,False,33.3,मेरा office पहले पहले enroll में ही था.
+Deepgram-nova-2,mg_road_noise_15.mp3,mg road,kal mg road me earings stall lagne wale hai,noisy,hinglish,709.0,,0.6667,0.4186,True,100.0,कल MG road में earins stall लगने वाले हैं.
+Deepgram-nova-2,jpnagar_rain_noise_16.mp3,jp nagar,yaar jp nagar me bohot tej barish ho rahi hai,rain,hindi,666.3,,1.0,0.7556,False,40.0,यार JP नगर में तो बहुत तेज़ बारिश हो रही है.
+Deepgram-nova-2,arekere_noise_17.mp3,arekere,Mera dost ka flat arekere mein hai,noisy,hindi,693.5,,1.0,0.7059,False,14.3,मेरी दोस्त का flat अरे केरे में है
+Deepgram-nova-2,yashwantpur_noise_18.mp3,yeshwanthpur,train yashwantpur aadhe ghante late pahuchegi,noisy,hinglish,688.8,,0.8333,0.8,False,16.7,प्रेम यशवंतपुर आधे घंटे late पहुंचेगी.
+Deepgram-nova-2,bommanahalli_noise_19.mp3,bommanahalli,Bro i will meet you at bommanahalli bus stop in few minutes kindly wait,noisy,english,967.2,,0.1429,0.1549,False,34.8,"Bro, I will meet you at a बुमनाली bus stop in few minutes, kindly wait."
+Deepgram-nova-2,krpuram_quiet_20.mp3,kr puram,kr puram bridge cross karne mein hi aadha time chala jata hai,quiet,hinglish,887.9,,0.8333,0.5738,False,37.5,यह r पुरम bridge cross करने में ही आधा time चला जाता है.

@@ -1,0 +1,29 @@
+# Core ASR
+openai-whisper
+torch
+torchaudio
+
+# Deepgram API
+deepgram-sdk>=3.0.0
+
+# HuggingFace (AI4Bharat IndicWav2Vec)
+transformers>=4.35.0
+soundfile
+librosa
+
+# Audio processing
+pydub
+
+# Metrics
+jiwer
+rapidfuzz
+
+# Data & analysis
+pandas
+numpy
+matplotlib
+seaborn
+
+# Utilities
+python-dotenv
+tqdm

@@ -1,0 +1,11 @@
+model,failure_rank,locality,condition,language,sentence,transcript,wer,locality_fuzzy_score
+Deepgram-nova-2,1,bellandur,train,hindi,mera office pehle bellandur mein tha,मेरा office पहले पहले enroll में ही था.,1.1667,33.3
+Deepgram-nova-2,2,silk board,wind,hindi,mere flat se silk board bohot pass hai,मेरे plan से शिरकत बहुत time बहुत लंबे है.,1.125,22.2
+Deepgram-nova-2,3,majestic,noisy,hinglish,yahan se majestic jane mein tumhe lagbhag 30 minutes lag jayega,ध्यान से मैं just रुक जाने में तुम्हें लगभग फटे minutes लग जाएगी.,1.0909,37.5
+Deepgram-nova-2,4,koramangala,quiet,hindi,kal friend me sath na koramangala ghoom aya tha,कल friend के साथ ना call मंगला घूम आया था.,1.0,21.1
+Deepgram-nova-2,5,arekere,noisy,hindi,Mera dost ka flat arekere mein hai,मेरी दोस्त का flat अरे केरे में है,1.0,14.3
+Whisper-large-v3,1,arekere,noisy,hindi,Mera dost ka flat arekere mein hai,कि मेरी दोस्त का फ्लाट अरे के रह में है कि अ अ अ अ अ अ अ अ अ,2.8571,0.0
+Whisper-large-v3,2,marathahalli,quiet,english,it's showing that the cab driver is in  marathahalli only,इस चुएंग दाएड द टाइप राइवर डिजिजिन मारन थल्ली ओनली कर दो,1.2,0.0
+Whisper-large-v3,3,bellandur,train,hindi,mera office pehle bellandur mein tha,मेरा आफिस पहले बलेंडोर में भी था,1.1667,0.0
+Whisper-large-v3,4,rajajinagar,quiet_low,hindi,ek aacha restaurant mila rajajinagar side,एक अच्छा रेस्टोरेंट मिला राजाजी नगर साइड,1.1667,0.0
+Whisper-large-v3,5,jayanagar,wind,hindi,weekend mein main jayanagar jane wala hun,वीकेंड में मैं जय नगर जाने वाला हूँ,1.1429,0.0

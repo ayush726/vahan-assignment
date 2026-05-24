@@ -1,0 +1,3 @@
+model,WER,CER,Locality_Fuzzy,Avg_Latency_ms,N,Locality_Accuracy_%
+Deepgram-nova-2,0.8359,0.5747,43.555,898,20,20.0
+Whisper-large-v3,1.1244,0.8119,18.415,27536,20,10.0
